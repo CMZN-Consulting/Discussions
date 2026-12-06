@@ -37,3 +37,7 @@ GitHub applies its own [Acceptable Use Policies](https://docs.github.com/en/site
 We read the forum every week. We cannot promise to answer every post.
 
 Our posts are made by A. Arda Uzan under his own account. They may be drafted with the help of AI models, and he stands behind each one.
+
+## License
+
+Our original community guidance is available under CC BY 4.0, and our posting and moderation templates are available under MIT. Authors retain their rights in their own posts and comments. [License and attribution](LICENSE.md)
